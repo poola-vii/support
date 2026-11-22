@@ -2,18 +2,19 @@
 
 `poola-vii` が配っている Windows ユーティリティの問い合わせ窓口です。
 
-**English**: This is the support contact for the Windows utilities made by poola-vii. You can contact us in English or Japanese. The issue forms are in Japanese, but you can write in English. See the support page for each product: [TwoTile](https://poola-vii.github.io/twotile/support.en.html) / [Nintimer](https://poola-vii.github.io/nintimer/support.en.html).
+**English**: This is the support contact for the Windows utilities made by poola-vii. You can contact us in English or Japanese. The issue forms are in Japanese, but you can write in English. See the support page for each product: [TwoTile](https://poola-vii.github.io/twotile/support.en.html) / [Nintimer](https://poola-vii.github.io/nintimer/support.en.html) / [HamonPlayer](https://poola-vii.github.io/hamonplayer/support.en.html).
 
-> **TwoTile と Nintimer を無料の公開βとして公開しています。** 気づいたことをお知らせください。
+> **TwoTile・Nintimer・HamonPlayer を無料の公開βとして公開しています。** 気づいたことをお知らせください。
 >
 > | 製品 | 状況 |
 > |:---|:---|
 > | [TwoTile](https://poola-vii.github.io/twotile/) | 公開β（無料）。[Microsoft Store](https://apps.microsoft.com/detail/9NFM07C9TNPS) とポータブル版 |
-> | [Nintimer](https://poola-vii.github.io/nintimer/) | 公開β（無料）。[Microsoft Store](https://apps.microsoft.com/detail/9N7LCWZ81GSC) とポータブル版。問い合わせ先とサポート範囲は <https://poola-vii.github.io/nintimer/support.html>。**窓口はこのリポジトリだけです**（メールの窓口は TwoTile だけです） |
+> | [Nintimer](https://poola-vii.github.io/nintimer/) | 公開β（無料）。[Microsoft Store](https://apps.microsoft.com/detail/9N7LCWZ81GSC) とポータブル版。問い合わせ先とサポート範囲は <https://poola-vii.github.io/nintimer/support.html>。**窓口はこのリポジトリだけです**（メールの窓口は TwoTile と HamonPlayer だけです） |
+> | [HamonPlayer](https://poola-vii.github.io/hamonplayer/) | 公開β（無料）。[Microsoft Store](https://apps.microsoft.com/detail/9P297SKZ4T69) と setup.exe 版。問い合わせ先とサポート範囲は <https://poola-vii.github.io/hamonplayer/support.html>。GitHub のアカウントがなければ、メールでも受け付けます |
 >
 > 公式サイト: <https://poola-vii.github.io/>
 
-以下は TwoTile 1.0.9（公開β）時点の内容です。Nintimer は上の表の「問い合わせ先とサポート範囲」をご覧ください。
+以下は TwoTile 1.0.9（公開β）時点の内容です。Nintimer と HamonPlayer は上の表の「問い合わせ先とサポート範囲」をご覧ください。
 
 ## 問い合わせ先
 

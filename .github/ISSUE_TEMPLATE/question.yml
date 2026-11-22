@@ -16,6 +16,7 @@ body:
       options:
         - TwoTile
         - Nintimer
+        - HamonPlayer
         - どちらでもない（サイトや配布について）
     validations:
       required: true
