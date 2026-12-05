@@ -12,11 +12,11 @@
 |:---|:---|
 | TwoTile（Microsoft Store 版・ポータブル版） | 公開β（無料）として配っています |
 | Nintimer（Microsoft Store 版・ポータブル版） | 公開β（無料）として配っています |
-| HamonPlayer（Microsoft Store 版・setup.exe 版） | 公開β（無料）として配っています |
+| HamonPlayer（Microsoft Store 版・setup.exe 版・スマホ版（Android）） | 公開β（無料）として配っています |
 | 公式サイト <https://poola-vii.github.io/> | 公開中 |
 | 配布元 <https://github.com/poola-vii/TwoTile-releases> | 公開中（ポータブル版を Releases で配っています） |
 | 配布元 <https://github.com/poola-vii/Nintimer-releases> | 公開中（ポータブル版を Releases で配っています） |
-| 配布元 <https://github.com/poola-vii/HamonPlayer-releases> | 公開中（setup.exe 版を Releases で配っています） |
+| 配布元 <https://github.com/poola-vii/HamonPlayer-releases> | 公開中（setup.exe 版とスマホ版の APK を Releases で配っています） |
 
 **対象になるのは、配布されている最新の版です。** ソースコードは非公開のため、公開されているのは実行できる形だけです。
 
@@ -24,7 +24,7 @@
 
 - 何が起きるか、どうすれば再現できるか
 - 影響（何ができてしまうか）
-- 試した環境（製品の版、Windows の版）
+- 試した環境（製品の版、Windows の版。HamonPlayer のスマホ版なら、スマホの機種名と Android のバージョンも）
 
 ## お約束できること・できないこと
 
